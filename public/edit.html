@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Blitzquiz Editor</title>
+<link rel="stylesheet" href="/style.css">
+<style>
+  body { height: 100vh; display: grid; grid-template-rows: auto 1fr; overflow: hidden; }
+  header { display: flex; align-items: center; gap: 12px; padding: 10px 18px; background: #0008; }
+  header input { flex: 1; max-width: 460px; background: #ffffff14; border: 2px solid transparent; color: #fff; font-weight: 800; font-size: 18px; padding: 8px 12px; border-radius: 8px; }
+  header input:focus { border-color: var(--accent); outline: none; }
+  #saved { color: #aab; font-size: 13px; min-width: 90px; }
+  .layout { display: grid; grid-template-columns: 230px 1fr 270px; min-height: 0; }
+  .side { overflow-y: auto; padding: 12px; background: #0004; }
+  .qitem { background: #ffffff10; border-radius: 10px; padding: 8px 10px; margin-bottom: 8px; cursor: pointer; border: 2px solid transparent; position: relative; }
+  .qitem.sel { border-color: var(--accent); background: #ffffff1d; }
+  .qitem .n { font-size: 12px; color: #aab; display: flex; justify-content: space-between; }
+  .qitem .t { font-weight: 700; font-size: 14px; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; margin-top: 2px; }
+  .qitem .tools { display: none; gap: 4px; margin-top: 6px; }
+  .qitem.sel .tools { display: flex; }
+  .qitem .tools button { background: #ffffff22; color: #fff; border-radius: 6px; padding: 3px 7px; font-size: 13px; }
+  .center-ed { overflow-y: auto; padding: 22px 30px 60px; display: flex; flex-direction: column; gap: 16px; align-items: center; }
+  .center-ed > * { width: min(880px, 100%); }
+  .qtext { background: #fff; color: var(--ink); border: 0; border-radius: 10px; font-size: 24px; font-weight: 800; text-align: center; padding: 16px; resize: none; box-shadow: 0 6px 0 #0003; }
+  .media { min-height: 220px; border-radius: 12px; border: 3px dashed #ffffff44; display: grid; place-items: center; text-align: center; padding: 16px; position: relative; }
+  .media.drag { background: #ffffff14; border-color: var(--accent); }
+  .media { overflow: hidden; }
+  .media img, .media video, .media iframe { max-width: 100%; max-height: 340px; width: auto; height: auto; object-fit: contain; border-radius: 8px; display: block; -webkit-user-drag: none; user-select: none; }
+  .pinedit img { max-height: 340px; max-width: 100%; display: block; }
+  .media iframe { width: 600px; height: 338px; border: 0; }
+  .media .rm { position: absolute; top: 8px; right: 8px; }
+  .media .row { display: flex; gap: 8px; flex-wrap: wrap; justify-content: center; margin-top: 10px; }
+  .media input[type=text] { padding: 8px 10px; border-radius: 8px; border: 0; width: 280px; }
+  .prog { height: 6px; background: #ffffff22; border-radius: 3px; width: 240px; overflow: hidden; margin-top: 10px; }
+  .prog i { display: block; height: 100%; width: 0; background: var(--accent); }
+  .opts { display: grid; grid-template-columns: 1fr 1fr; gap: 12px; }
+  .opt { display: flex; align-items: center; gap: 10px; border-radius: 10px; padding: 10px 12px; box-shadow: 0 5px 0 #0004; }
+  .opt .shape { font-size: 30px; }
+  .opt input[type=text] { flex: 1; background: #ffffff2a; border: 0; color: #fff; font-weight: 800; font-size: 17px; padding: 10px; border-radius: 8px; min-width: 0; }
+  .opt input::placeholder { color: #ffffffaa; }
+  .chk { width: 38px; height: 38px; border-radius: 50%; border: 3px solid #fff; background: transparent; color: #fff; font-size: 20px; font-weight: 900; flex: none; }
+  .chk.on { background: var(--ok); border-color: var(--ok); }
+  .opt .x { background: transparent; color: #fff; font-size: 18px; opacity: .7; }
+  .panel { background: #ffffff10; border-radius: 12px; padding: 16px; display: grid; gap: 10px; }
+  .panel label { display: grid; gap: 4px; font-size: 13px; color: #ccd; font-weight: 700; }
+  .panel input, .panel select { padding: 9px 10px; border-radius: 8px; border: 0; font-weight: 700; }
+  .row2 { display: grid; grid-template-columns: 1fr 1fr; gap: 10px; }
+  .row3 { display: grid; grid-template-columns: 1fr 1fr 1fr; gap: 10px; }
+  .settings h4 { margin: 14px 0 6px; font-size: 13px; text-transform: uppercase; letter-spacing: 1px; color: #aab; }
+  .settings select, .settings input:not([type=checkbox]):not([type=radio]) { width: 100%; padding: 9px; border-radius: 8px; border: 0; font-weight: 700; }
+  .types { display: grid; gap: 6px; }
+  .types button { display: flex; gap: 10px; align-items: center; text-align: left; background: #ffffff10; color: #fff; padding: 8px 10px; border-radius: 8px; border: 2px solid transparent; }
+  .types button.sel { border-color: var(--accent); background: #ffffff20; }
+  .types small { display: block; color: #aab; font-size: 11px; }
+  .pop-types { position: fixed; inset: 0; background: #000a; display: grid; place-items: center; z-index: 30; }
+  .pop-types .card { width: min(520px, 92vw); display: grid; gap: 8px; grid-template-columns: 1fr 1fr; }
+  .pop-types button { text-align: left; padding: 12px; border-radius: 10px; background: #f1f2f9; color: var(--ink); }
+  .pop-types button:hover { background: #fff3c4; }
+  .pop-types b { display: block; font-size: 16px; }
+  .pinedit { position: relative; display: inline-block; cursor: crosshair; }
+  .pinedit .tgt { position: absolute; border: 3px solid var(--ok); background: #2bd67b44; border-radius: 50%; transform: translate(-50%, -50%); pointer-events: none; }
+  .tags { display: flex; flex-wrap: wrap; gap: 8px; }
+  .tags span { background: var(--ok); color: #fff; padding: 6px 10px; border-radius: 8px; font-weight: 700; }
+  .tags span button { background: none; color: #fff; margin-left: 6px; }
+  .ord { display: flex; gap: 8px; align-items: center; }
+  .ord b { width: 30px; height: 30px; border-radius: 50%; background: var(--c3); display: grid; place-items: center; flex: none; }
+  .ord input { flex: 1; }
+  .ord button { background: #ffffff22; color: #fff; border-radius: 6px; padding: 6px 9px; }
+  .empty { text-align: center; color: #aab; margin-top: 80px; }
+  .hint { font-size: 12px; color: #aab; }
+</style>
+</head>
+<body>
+<header>
+  <a href="/studio" class="btn ghost small">← Studio</a>
+  <input id="title" placeholder="Titel des Quiz">
+  <span id="saved"></span>
+  <span style="flex:1"></span>
+  <button class="btn ghost small" id="exp">Exportieren</button>
+  <a class="btn small" id="host">▶ Hosten</a>
+</header>
+<div class="layout">
+  <div class="side"><div id="qlist"></div><button class="btn" style="width:100%" id="add">＋ Frage</button>
+    <div id="series" class="panel" style="margin-top:14px;padding:12px"></div>
+    <h4 style="color:#aab;font-size:12px;margin:18px 0 6px">TITELBILD</h4>
+    <div id="cover"></div>
+  </div>
+  <div class="center-ed" id="ed"></div>
+  <div class="side settings" id="set"></div>
+</div>
+<script type="module" src="/edit.js"></script>
+</body>
+</html>

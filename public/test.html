@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Blitzquiz Testrunde</title>
+<link rel="stylesheet" href="/style.css">
+<style>
+  body { height: 100vh; overflow: hidden; display: flex; flex-direction: column; }
+  .bar { display: flex; align-items: center; gap: 10px; padding: 8px 14px; background: #0007; font-weight: 800; flex-wrap: wrap; }
+  .bar select { padding: 6px 8px; border-radius: 8px; border: 0; font-weight: 800; }
+  .bar .sp { flex: 1; }
+  .wrap { flex: 1; display: flex; gap: 16px; padding: 14px; min-height: 0; }
+  .screen { flex: 1; display: flex; flex-direction: column; gap: 6px; min-width: 0; }
+  .screen iframe { flex: 1; border: 0; border-radius: 12px; box-shadow: 0 10px 40px #0008; background: #0d1330; }
+  .phone { display: flex; flex-direction: column; gap: 6px; align-items: center; height: 100%; }
+  .frame { height: calc(100% - 26px); aspect-ratio: 390 / 820; border-radius: 34px; padding: 10px; background: #111; box-shadow: 0 10px 40px #000a, inset 0 0 0 2px #333; }
+  .frame iframe { width: 100%; height: 100%; border: 0; border-radius: 24px; background: #0d1330; }
+  .lab { color: #ccd; font-size: 13px; font-weight: 800; text-transform: uppercase; letter-spacing: 1px; }
+</style>
+</head>
+<body>
+<div class="bar">
+  <span id="lg"></span>
+  <label>Quiz <select id="qz"></select></label>
+  <label>Bots <select id="nb"><option>0</option><option>1</option><option>2</option><option selected>3</option><option>5</option><option>8</option></select></label>
+  <button class="btn small" id="go">Neue Runde</button>
+  <span class="sp"></span>
+  <span class="muted" style="color:#aab" id="info">Links der grosse Bildschirm, rechts dein Handy.</span>
+</div>
+<div class="wrap">
+  <div class="screen"><span class="lab">Grosser Bildschirm (Host)</span><iframe id="host"></iframe></div>
+  <div class="phone"><span class="lab">Dein Handy</span><div class="frame"><iframe id="phone"></iframe></div></div>
+</div>
+<script type="module">
+import { LOGO, $, ANIMALS, TEAMS } from '/common.js';
+$('#lg').innerHTML = LOGO.replace('class="logo"', 'class="logo" style="font-size:24px"');
+const manual = new URLSearchParams(location.search).has('manual') ? '&manual' : '';
+const L = await (await fetch('/api/quizzes')).json();
+$('#qz').innerHTML = L.map(q => `<option value="${q.id}" ${q.id === 'kollegen' ? 'selected' : ''}>${q.title}</option>`).join('');
+
+const BOTS = [['Lenny', 't:ska'], ['David', '🦉'], ['Bhavesh', 't:yb'], ['Noah', '🐼'], ['Mia', '🦊'], ['Timo', 't:amr'], ['Lea', '🐸'], ['Jan', 't:fcb']];
+let bots = [];
+
+function startBots(pin, n) {
+  bots.forEach(b => b.close()); bots = [];
+  BOTS.slice(0, n).forEach(([name, avatar], k) => setTimeout(() => {
+    const ws = new WebSocket('ws://' + location.host); bots.push(ws);
+    const skill = .35 + Math.random() * .5; let last = -1;
+    ws.onopen = () => ws.send(JSON.stringify({ t: 'join', pin, name, avatar }));
+    ws.onmessage = e => {
+      const m = JSON.parse(e.data);
+      if (m.t !== 'state' || m.phase !== 'answer' || m.answered || m.question.num === last) return;
+      last = m.question.num; const q = m.question;
+      let a;
+      if (q.options) a = q.multi ? q.options.map((_, i) => i).filter(() => Math.random() < .6) : Math.floor(Math.random() * q.options.length);
+      if (q.multi && !a.length) a = [0];
+      if (q.type === 'type') a = ['keine Ahnung', 'Bern', 'Drache'][Math.floor(Math.random() * 3)];
+      if (q.type === 'slider') a = Math.round((q.min + Math.random() * (q.max - q.min)) / q.step) * q.step;
+      if (q.type === 'order') { a = q.items.map(x => x.i); if (Math.random() < skill) a.sort((x, y) => x - y); }
+      if (q.type === 'pin') a = { x: Math.random(), y: Math.random() };
+      const delay = 1200 + Math.random() * Math.min(q.time * 1000 * .6, 9000);
+      setTimeout(() => { ws.send(JSON.stringify({ t: 'answer', a })); if (Math.random() < .25) ws.send(JSON.stringify({ t: 'react', e: ['🔥', '😂', '😱', '👏'][Math.random() * 4 | 0] })); }, delay);
+    };
+  }, 900 + k * 700));
+}
+
+async function newRound() {
+  bots.forEach(b => b.close()); bots = [];
+  const id = $('#qz').value;
+  sessionStorage.removeItem('bqHost_' + id); sessionStorage.removeItem('bq');
+  $('#phone').src = 'about:blank';
+  $('#host').src = `/host?quiz=${id}${manual}`;
+  $('#info').textContent = 'Spiel wird erstellt …';
+  let pin = null;
+  for (let i = 0; i < 40 && !pin; i++) { await new Promise(r => setTimeout(r, 250)); pin = $('#host').contentDocument?.querySelector('.pin b')?.textContent.replace(/\D/g, ''); }
+  if (!pin) { $('#info').textContent = 'Konnte das Spiel nicht starten.'; return; }
+  $('#phone').src = `/?pin=${pin}${manual}`;
+  const lan = $('#host').contentDocument.querySelector('.how b')?.textContent || location.host;
+  $('#info').innerHTML = `Echtes Handy (gleiches WLAN): <b style="color:#fff;user-select:all">http://${lan}</b> · Code ${pin}`;
+  startBots(pin, +$('#nb').value);
+}
+$('#go').onclick = newRound;
+newRound();
+</script>
+</body>
+</html>

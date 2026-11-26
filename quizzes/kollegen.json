@@ -1,0 +1,1469 @@
+{
+ "title": "Wer kennt uns wirklich?",
+ "cover": "",
+ "series": true,
+ "questions": [
+  {
+   "cat": "friend",
+   "type": "quiz",
+   "time": 30,
+   "points": 1,
+   "media": null,
+   "multi": false,
+   "text": "An welchem Spiel der 5. Liga (FC Bolligen) war Bhavesh NICHT im Aufgebot?",
+   "options": [
+    {
+     "text": "26.04.25 · SC Münchenbuchsee a – FC Bolligen (1:2)",
+     "correct": false
+    },
+    {
+     "text": "03.05.25 · FC Bolligen – FC Bethlehem BE a (1:4)",
+     "correct": false
+    },
+    {
+     "text": "10.05.25 · FC Ittigen – FC Bolligen (2:2)",
+     "correct": true
+    },
+    {
+     "text": "17.05.25 · FC Bolligen – C.F. España (1:3)",
+     "correct": false
+    }
+   ],
+   "who": "Bhavesh",
+   "deco": [
+    "⚽",
+    "🥅",
+    "📋",
+    "👟"
+   ]
+  },
+  {
+   "cat": "friend",
+   "type": "quiz",
+   "time": 20,
+   "points": 1,
+   "media": null,
+   "multi": false,
+   "text": "David: Wie hiess unser Tier bei Habeggers Workshop?",
+   "options": [
+    {
+     "text": "Habeg-Peg",
+     "correct": false
+    },
+    {
+     "text": "Habi-Bibi",
+     "correct": true
+    },
+    {
+     "text": "Peggi-Habi",
+     "correct": false
+    },
+    {
+     "text": "Babahabba",
+     "correct": false
+    }
+   ],
+   "who": "David",
+   "deco": [
+    "🐾",
+    "🎨",
+    "🛠️",
+    "🐻"
+   ]
+  },
+  {
+   "cat": "friend",
+   "type": "quiz",
+   "time": 20,
+   "points": 1,
+   "media": null,
+   "multi": false,
+   "text": "Lenny: Was machte er bei einem Ex-Crush, was zum Running Gag wurde?",
+   "options": [
+    {
+     "text": "Jede ihrer Storys innert Sekunden angeschaut",
+     "correct": false
+    },
+    {
+     "text": "Sie auf Insta immer wieder neu angefragt",
+     "correct": true
+    },
+    {
+     "text": "Ihr ständig Reels geschickt, aber nie geschrieben",
+     "correct": false
+    },
+    {
+     "text": "Jeden Tag einen Snap geschickt, nur für den Streak",
+     "correct": false
+    }
+   ],
+   "who": "Lenny",
+   "deco": [
+    "📸",
+    "💌",
+    "📱",
+    "❤️"
+   ]
+  },
+  {
+   "cat": "me",
+   "type": "order",
+   "time": 30,
+   "points": 1,
+   "media": null,
+   "text": "Für Rafael: Welcher Gulag wäre am wenigsten schlimm, welcher am schlimmsten? Sortiere!",
+   "items": [
+    "Chabarowsk",
+    "Magadan",
+    "Ugolnye Kopy"
+   ],
+   "who": "Rafael",
+   "deco": [
+    "⛓️",
+    "❄️",
+    "🏔️",
+    "🚂"
+   ]
+  },
+  {
+   "cat": "me",
+   "type": "pin",
+   "time": 30,
+   "points": 1,
+   "text": "Rafaels Lieblings-Gulag: Wo liegt Magadan?",
+   "media": {
+    "kind": "image",
+    "src": "/media/magadan-karte.svg",
+    "when": "during",
+    "phone": false,
+    "aspect": 2.157
+   },
+   "target": {
+    "x": 0.7538,
+    "y": 0.4741,
+    "r": 0.05
+   },
+   "who": "Rafael",
+   "deco": [
+    "❄️",
+    "🧭",
+    "🗺️",
+    "⛓️"
+   ]
+  },
+  {
+   "cat": "me",
+   "type": "quiz",
+   "time": 20,
+   "points": 1,
+   "media": null,
+   "multi": false,
+   "text": "Welches Merkmal trifft bei Rafaels Crushes NICHT zu?",
+   "options": [
+    {
+     "text": "Spitze Nase",
+     "correct": false
+    },
+    {
+     "text": "Französischer Name",
+     "correct": false
+    },
+    {
+     "text": "Eher dünn",
+     "correct": false
+    },
+    {
+     "text": "Gebräunt",
+     "correct": true
+    }
+   ],
+   "who": "Rafael",
+   "deco": [
+    "💘",
+    "👃",
+    "🌞",
+    "💅"
+   ]
+  },
+  {
+   "cat": "me",
+   "type": "quiz",
+   "time": 30,
+   "points": 1,
+   "media": null,
+   "multi": false,
+   "text": "Welcher dieser Namen ist KEIN Crush von Rafael (und war auch nie einer)?",
+   "options": [
+    {
+     "text": "Ameli",
+     "correct": false
+    },
+    {
+     "text": "Manon",
+     "correct": false
+    },
+    {
+     "text": "Aline",
+     "correct": false
+    },
+    {
+     "text": "Florence",
+     "correct": false
+    },
+    {
+     "text": "Irma",
+     "correct": false
+    },
+    {
+     "text": "Aliona",
+     "correct": true
+    }
+   ],
+   "who": "Rafael",
+   "deco": [
+    "💌",
+    "💘",
+    "🌹",
+    "😍"
+   ]
+  },
+  {
+   "cat": "me",
+   "type": "quiz",
+   "time": 30,
+   "points": 1,
+   "media": null,
+   "multi": false,
+   "text": "Welches Bundesliga-Team supportet Rafael am WENIGSTEN?",
+   "options": [
+    {
+     "text": "Bayern München",
+     "correct": false,
+     "logo": "t:bay"
+    },
+    {
+     "text": "Union Berlin",
+     "correct": false,
+     "logo": "t:fcu"
+    },
+    {
+     "text": "Werder Bremen",
+     "correct": false,
+     "logo": "t:svw"
+    },
+    {
+     "text": "SC Freiburg",
+     "correct": false,
+     "logo": "t:scf"
+    },
+    {
+     "text": "Mainz 05",
+     "correct": false,
+     "logo": "t:m05"
+    },
+    {
+     "text": "Bayer Leverkusen",
+     "correct": true,
+     "logo": "t:b04"
+    }
+   ],
+   "who": "Rafael",
+   "deco": [
+    "L:bl",
+    "t:bay",
+    "t:b04",
+    "t:bvb",
+    "t:rbl",
+    "t:vfb",
+    "t:sge",
+    "t:scf",
+    "t:wob",
+    "t:bmg",
+    "t:fcu",
+    "t:svw",
+    "t:m05",
+    "t:fca",
+    "t:tsg",
+    "t:fch",
+    "t:stp",
+    "t:hsv",
+    "t:koe"
+   ]
+  },
+  {
+   "cat": "me",
+   "type": "quiz",
+   "time": 20,
+   "points": 1,
+   "media": null,
+   "multi": false,
+   "text": "Über welche argentinische Liga weiss Rafael am WENIGSTEN?",
+   "options": [
+    {
+     "text": "Torneo Federal Amateur",
+     "correct": false
+    },
+    {
+     "text": "Primera C",
+     "correct": true
+    },
+    {
+     "text": "Primera Nacional",
+     "correct": false
+    },
+    {
+     "text": "Primera B",
+     "correct": false
+    }
+   ],
+   "who": "Rafael",
+   "deco": [
+    "L:arg",
+    "t:boca",
+    "t:river",
+    "⚽"
+   ]
+  },
+  {
+   "cat": "me",
+   "type": "quiz",
+   "time": 30,
+   "points": 1,
+   "media": null,
+   "multi": false,
+   "text": "Welches dieser Teams findet Rafael als einziges gut?",
+   "options": [
+    {
+     "text": "Bayer Leverkusen",
+     "correct": false,
+     "logo": "t:b04"
+    },
+    {
+     "text": "AS Rom",
+     "correct": false,
+     "logo": "t:roma"
+    },
+    {
+     "text": "Cosenza Calcio",
+     "correct": false,
+     "logo": "t:cos"
+    },
+    {
+     "text": "Boston Celtics",
+     "correct": false,
+     "logo": "t:bce"
+    },
+    {
+     "text": "Winnipeg Jets",
+     "correct": true,
+     "logo": "t:wpg"
+    },
+    {
+     "text": "Paris Saint-Germain",
+     "correct": false,
+     "logo": "t:psg"
+    }
+   ],
+   "who": "Rafael",
+   "deco": [
+    "t:wpg",
+    "L:nhl",
+    "t:b04",
+    "t:roma",
+    "t:cos",
+    "t:bce",
+    "t:psg"
+   ]
+  },
+  {
+   "cat": "me",
+   "type": "quiz",
+   "time": 20,
+   "points": 1,
+   "media": null,
+   "multi": false,
+   "text": "Gegen welches Team bekam Rafael von einem südostasiatischen Gegenspieler hinter dem Rücken des Schiris einen vollen Ellbogen ab?",
+   "options": [
+    {
+     "text": "FC Alle",
+     "correct": false
+    },
+    {
+     "text": "FC Courtételle",
+     "correct": true
+    },
+    {
+     "text": "FC Courrendlin",
+     "correct": false
+    },
+    {
+     "text": "FC Courroux",
+     "correct": false
+    },
+    {
+     "text": "Birse Football Club",
+     "correct": false
+    }
+   ],
+   "who": "Rafael",
+   "deco": [
+    "💥",
+    "⚽",
+    "🦵",
+    "🟥"
+   ]
+  },
+  {
+   "cat": "me",
+   "type": "quiz",
+   "time": 20,
+   "points": 1,
+   "multi": false,
+   "media": null,
+   "who": "Rafael",
+   "text": "Wer ist Rafaels Starspieler bei SKA-Chabarowsk?",
+   "options": [
+    {
+     "text": "Dmitri Sawrassow",
+     "correct": false
+    },
+    {
+     "text": "Georgi Gabulow",
+     "correct": true
+    },
+    {
+     "text": "Artjom Kurbatkin",
+     "correct": false
+    },
+    {
+     "text": "Ruslan Tschernjawin",
+     "correct": false
+    }
+   ],
+   "deco": [
+    "t:skh",
+    "⚽",
+    "🐯",
+    "❄️"
+   ]
+  },
+  {
+   "cat": "friend",
+   "type": "quiz",
+   "time": 20,
+   "points": 1,
+   "multi": false,
+   "media": null,
+   "who": "Adrian",
+   "text": "Adrian: In welcher Stadt wurden wir im KFC vom Ölmann angegriffen, und alles war so ölig?",
+   "options": [
+    {
+     "text": "Székesfehérvár",
+     "correct": false,
+     "logo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a7/V._Zichy-h%C3%A1z%2C_k%C3%A9s%C5%91bb_Magyar_sz%C3%A1ll%C3%B3_%283831._sz%C3%A1m%C3%BA_m%C5%B1eml%C3%A9k%29.jpg/330px-V._Zichy-h%C3%A1z%2C_k%C3%A9s%C5%91bb_Magyar_sz%C3%A1ll%C3%B3_%283831._sz%C3%A1m%C3%BA_m%C5%B1eml%C3%A9k%29.jpg"
+    },
+    {
+     "text": "Jakabszállás",
+     "correct": false,
+     "logo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e6/Jakabsz%C3%A1ll%C3%A1s2.jpg/330px-Jakabsz%C3%A1ll%C3%A1s2.jpg"
+    },
+    {
+     "text": "Cegléd",
+     "correct": true,
+     "logo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ea/Cegled_Calvinist_great_church.jpg/330px-Cegled_Calvinist_great_church.jpg"
+    },
+    {
+     "text": "Kecskemét",
+     "correct": false,
+     "logo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6b/V%C3%A1rosi_Tan%C3%A1csh%C3%A1z_%282253._sz%C3%A1m%C3%BA_m%C5%B1eml%C3%A9k%29_4.jpg/330px-V%C3%A1rosi_Tan%C3%A1csh%C3%A1z_%282253._sz%C3%A1m%C3%BA_m%C5%B1eml%C3%A9k%29_4.jpg"
+    }
+   ],
+   "deco": [
+    "🍗",
+    "🛢️",
+    "😱",
+    "🌶️"
+   ]
+  },
+  {
+   "cat": "friend",
+   "type": "quiz",
+   "time": 20,
+   "points": 1,
+   "multi": false,
+   "media": null,
+   "who": "Samuel",
+   "text": "Samuel: Welchen Brawler pushte Samuel immer auf Prestige 2, als wir mit Bernamaro von Zürich nach Hause fuhren?",
+   "options": [
+    {
+     "text": "Bull",
+     "correct": false,
+     "logo": "https://cdn.brawlify.com/brawlers/borderless/16000002.png"
+    },
+    {
+     "text": "Shade",
+     "correct": false,
+     "logo": "https://cdn.brawlify.com/brawlers/borderless/16000086.png"
+    },
+    {
+     "text": "Mandy",
+     "correct": true,
+     "logo": "https://cdn.brawlify.com/brawlers/borderless/16000065.png"
+    },
+    {
+     "text": "Piper",
+     "correct": false,
+     "logo": "https://cdn.brawlify.com/brawlers/borderless/16000015.png"
+    }
+   ],
+   "deco": [
+    "https://cdn.brawlify.com/brawlers/borderless/16000065.png",
+    "https://cdn.brawlify.com/brawlers/borderless/16000002.png",
+    "https://cdn.brawlify.com/brawlers/borderless/16000086.png",
+    "https://cdn.brawlify.com/brawlers/borderless/16000015.png",
+    "🚆",
+    "🏆",
+    "🍬"
+   ]
+  },
+  {
+   "cat": "friend",
+   "type": "quiz",
+   "time": 20,
+   "points": 1,
+   "multi": false,
+   "media": null,
+   "who": "Thibault",
+   "text": "Thibault: Was war das erste legendäre Pokémon, das wir bei den Raids am Mittwoch fangen konnten?",
+   "options": [
+    {
+     "text": "Mewtu",
+     "correct": false,
+     "logo": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/150.png"
+    },
+    {
+     "text": "Lugia",
+     "correct": false,
+     "logo": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/249.png"
+    },
+    {
+     "text": "Kapu-Kime",
+     "correct": true,
+     "logo": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/788.png"
+    },
+    {
+     "text": "Rayquaza",
+     "correct": false,
+     "logo": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/384.png"
+    }
+   ],
+   "deco": [
+    "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/150.png",
+    "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/249.png",
+    "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/788.png",
+    "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/384.png"
+   ]
+  },
+  {
+   "cat": "friend",
+   "type": "quiz",
+   "time": 20,
+   "points": 1,
+   "multi": false,
+   "media": null,
+   "who": "Elio",
+   "text": "Elio: Was macht Rafael jedes Mal, wenn Elio am Bahnhof Bern die Rolltreppe nehmen muss?",
+   "options": [
+    {
+     "text": "Ein Foto von ihm machen",
+     "correct": false,
+     "logo": "https://cdn.jsdelivr.net/gh/twitter/twemoji@14.0.2/assets/svg/1f4f8.svg"
+    },
+    {
+     "text": "Jemanden von hinten antippen",
+     "correct": false,
+     "logo": "https://cdn.jsdelivr.net/gh/twitter/twemoji@14.0.2/assets/svg/1f449.svg"
+    },
+    {
+     "text": "Ihn filmen",
+     "correct": true,
+     "logo": "https://cdn.jsdelivr.net/gh/twitter/twemoji@14.0.2/assets/svg/1f3a5.svg"
+    },
+    {
+     "text": "Die Rolltreppe gegen die Laufrichtung hochrennen",
+     "correct": false,
+     "logo": "https://cdn.jsdelivr.net/gh/twitter/twemoji@14.0.2/assets/svg/1f3c3.svg"
+    }
+   ],
+   "deco": [
+    "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9d/Bern_Hauptbahnhof_%282014%29.jpg/330px-Bern_Hauptbahnhof_%282014%29.jpg",
+    "🎥",
+    "🚉",
+    "📱",
+    "🤳"
+   ]
+  },
+  {
+   "cat": "friend",
+   "type": "quiz",
+   "time": 20,
+   "points": 1,
+   "multi": false,
+   "media": null,
+   "who": "Andrin",
+   "text": "Welche Stadt aus dem Russischunterricht kennt Andrin und braucht sie in jedem Spiel?",
+   "options": [
+    {
+     "text": "Irkutsk",
+     "correct": false,
+     "logo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/13/Teatr_Dramatyczny_w_Irkucku.JPG/330px-Teatr_Dramatyczny_w_Irkucku.JPG"
+    },
+    {
+     "text": "Ulan-Ude",
+     "correct": true,
+     "logo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1a/%D0%96%D0%B8%D0%BB%D0%BE%D0%B9_%D0%B4%D0%BE%D0%BC_%D0%BF%D0%BE_%D1%83%D0%BB._%D0%91%D0%B0%D0%BD%D0%B7%D0%B0%D1%80%D0%BE%D0%B2%D0%B0_15.jpg/330px-%D0%96%D0%B8%D0%BB%D0%BE%D0%B9_%D0%B4%D0%BE%D0%BC_%D0%BF%D0%BE_%D1%83%D0%BB._%D0%91%D0%B0%D0%BD%D0%B7%D0%B0%D1%80%D0%BE%D0%B2%D0%B0_15.jpg"
+    },
+    {
+     "text": "Tschita",
+     "correct": false,
+     "logo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5a/%D0%9A%D0%BE%D0%BB%D0%BB%D0%B0%D0%B6_%D0%A7%D0%B8%D1%82%D0%B0.jpg/330px-%D0%9A%D0%BE%D0%BB%D0%BB%D0%B0%D0%B6_%D0%A7%D0%B8%D1%82%D0%B0.jpg"
+    },
+    {
+     "text": "Syktywkar",
+     "correct": false,
+     "logo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1f/%D0%A1%D1%8B%D0%BA%D1%82%D1%8B%D0%B2%D0%BA%D0%B0%D1%80_-_panoramio_%281%29.jpg/330px-%D0%A1%D1%8B%D0%BA%D1%82%D1%8B%D0%B2%D0%BA%D0%B0%D1%80_-_panoramio_%281%29.jpg"
+    }
+   ],
+   "deco": [
+    "🪆",
+    "❄️",
+    "🗺️",
+    "🚂"
+   ]
+  },
+  {
+   "cat": "friend",
+   "type": "quiz",
+   "time": 20,
+   "points": 1,
+   "multi": false,
+   "media": {
+    "kind": "image",
+    "src": "/media/taverne-spieler.jpg",
+    "when": "during",
+    "phone": true,
+    "aspect": 0.75
+   },
+   "who": "Joachim",
+   "text": "Als Rafael und Joachim am Spiel waren, wurde dieser Spieler («Adejumo Jimoh Jimoh Ismael») für Taverne eingewechselt und machte 3 Tore. Wie fielen sie?",
+   "options": [
+    {
+     "text": "1 Kopfball, 1 Penalty, 1 mit dem Fuss",
+     "correct": false
+    },
+    {
+     "text": "2 Kopfbälle, 1 mit dem Fuss",
+     "correct": true
+    },
+    {
+     "text": "2 mit dem Fuss, 1 Kopfball",
+     "correct": false
+    },
+    {
+     "text": "2 mit dem Fuss, 1 Penalty",
+     "correct": false
+    }
+   ],
+   "deco": [
+    "⚽",
+    "🥅",
+    "🎩",
+    "🔥"
+   ]
+  },
+  {
+   "cat": "friend",
+   "type": "quiz",
+   "time": 20,
+   "points": 1,
+   "multi": false,
+   "media": {
+    "kind": "image",
+    "src": "/media/flurin-rugbylegende.png",
+    "when": "during",
+    "phone": true,
+    "aspect": 0.8823529411764706
+   },
+   "who": "Flurin",
+   "text": "Flurin: Wer ist diese Legende seines Rugbyklubs?",
+   "options": [
+    {
+     "text": "Leon Luginbühl",
+     "correct": false
+    },
+    {
+     "text": "Leonard Luginbühl",
+     "correct": false
+    },
+    {
+     "text": "Louis Leobühl",
+     "correct": false
+    },
+    {
+     "text": "Leo Luginbühl",
+     "correct": true
+    }
+   ],
+   "deco": [
+    "🏉",
+    "🐐",
+    "👑",
+    "🏆",
+    "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/db/General_Rugby_Union_backplay.JPG/330px-General_Rugby_Union_backplay.JPG"
+   ]
+  },
+  {
+   "cat": "friend",
+   "type": "quiz",
+   "time": 20,
+   "points": 1,
+   "multi": false,
+   "media": null,
+   "who": "Otto",
+   "text": "Otto: Am Zibelemärit schoss Rafael jemandem Konfetti ins Gesicht, der gerade ass. Was warf der ihm an?",
+   "options": [
+    {
+     "text": "Hotdog",
+     "correct": false,
+     "logo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f0/Hotdog.PNG/330px-Hotdog.PNG"
+    },
+    {
+     "text": "Burger",
+     "correct": true,
+     "logo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/47/Hamburger_%28black_bg%29.jpg/330px-Hamburger_%28black_bg%29.jpg"
+    },
+    {
+     "text": "Zwiebelkuchen",
+     "correct": false,
+     "logo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0e/Zwiebelkuchen_1.JPG/330px-Zwiebelkuchen_1.JPG"
+    },
+    {
+     "text": "Bratwurst",
+     "correct": false,
+     "logo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b0/German_Bratw%C3%BCrste.jpg/330px-German_Bratw%C3%BCrste.jpg"
+    }
+   ],
+   "deco": [
+    "🎉",
+    "🧅",
+    "🍔",
+    "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/14/Zibelemaerit-Bern-2013-11-25.jpg/330px-Zibelemaerit-Bern-2013-11-25.jpg",
+    "🎊",
+    "🌭"
+   ]
+  },
+  {
+   "cat": "friend",
+   "type": "quiz",
+   "time": 20,
+   "points": 1,
+   "multi": false,
+   "media": null,
+   "who": "David",
+   "text": "Basketball in der Schönau gegen Samuel und sein Dreamteam voller Starspieler: David hatte den entscheidenden Wurf auf der Hand und verschoss. Welchen?",
+   "options": [
+    {
+     "text": "Kurzer Bank Shot, 1 Meter vom Korb",
+     "correct": true
+    },
+    {
+     "text": "Jumper aus der Mitteldistanz",
+     "correct": false
+    },
+    {
+     "text": "Dreier",
+     "correct": false
+    },
+    {
+     "text": "Layup",
+     "correct": false
+    }
+   ],
+   "deco": [
+    "🏀",
+    "⛹️",
+    "😩",
+    "🏆"
+   ]
+  },
+  {
+   "key": "rafael-heimatort",
+   "cat": "me",
+   "type": "quiz",
+   "time": 20,
+   "points": 1,
+   "multi": false,
+   "media": null,
+   "who": "Rafael",
+   "text": "Was ist Rafaels Heimatort?",
+   "options": [
+    {
+     "text": "Interlaken",
+     "correct": false,
+     "logo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/54/Interlaken_aer.jpg/330px-Interlaken_aer.jpg"
+    },
+    {
+     "text": "Matten bei Interlaken",
+     "correct": false,
+     "logo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/52/Interlaken%2C_Zwitserland.jpg/330px-Interlaken%2C_Zwitserland.jpg"
+    },
+    {
+     "text": "Unterseen",
+     "correct": true,
+     "logo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8b/2006-Unterseen.jpg/330px-2006-Unterseen.jpg"
+    },
+    {
+     "text": "Bönigen",
+     "correct": false,
+     "logo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ed/5627_-_B%C3%B6nigen_and_Ringgenberg_viewed_from_Schynige_Platte.JPG/330px-5627_-_B%C3%B6nigen_and_Ringgenberg_viewed_from_Schynige_Platte.JPG"
+    }
+   ],
+   "deco": [
+    "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8b/2006-Unterseen.jpg/330px-2006-Unterseen.jpg",
+    "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/54/Interlaken_aer.jpg/330px-Interlaken_aer.jpg",
+    "🏔️",
+    "🇨🇭",
+    "🛶",
+    "🪂"
+   ]
+  },
+  {
+   "key": "rafael-wohnort",
+   "cat": "me",
+   "type": "quiz",
+   "time": 20,
+   "points": 1,
+   "multi": false,
+   "media": null,
+   "who": "Rafael",
+   "text": "Wo wohnte Rafael, bevor er nach Bolligen zog?",
+   "options": [
+    {
+     "text": "Ostermundigen",
+     "correct": false,
+     "logo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5d/Ostermundigenrarp.jpg/330px-Ostermundigenrarp.jpg"
+    },
+    {
+     "text": "Gümligen",
+     "correct": true,
+     "logo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9f/G%C3%BCmligen_Kirche.JPG/330px-G%C3%BCmligen_Kirche.JPG"
+    },
+    {
+     "text": "Rubigen",
+     "correct": false,
+     "logo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/82/2010-03-28_Rubigen_%28Foto_Dietrich_Michael_Weidmann%29_151.jpg/330px-2010-03-28_Rubigen_%28Foto_Dietrich_Michael_Weidmann%29_151.jpg"
+    },
+    {
+     "text": "Muri bei Bern",
+     "correct": false,
+     "logo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2f/Kirche_Muri_bei_Bern_1.jpg/330px-Kirche_Muri_bei_Bern_1.jpg"
+    }
+   ],
+   "deco": [
+    "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/98/Bolligen_mit_Kirche.jpg/330px-Bolligen_mit_Kirche.jpg",
+    "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9f/G%C3%BCmligen_Kirche.JPG/330px-G%C3%BCmligen_Kirche.JPG",
+    "🏠",
+    "📦",
+    "🚚",
+    "🐻"
+   ]
+  },
+  {
+   "key": "rafael-staedte",
+   "cat": "me",
+   "type": "quiz",
+   "time": 30,
+   "points": 1,
+   "multi": true,
+   "media": null,
+   "who": "Rafael",
+   "text": "In welchen dieser Städte war Rafael schon?",
+   "options": [
+    {
+     "text": "Chur",
+     "correct": false,
+     "logo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e7/View_of_Chur.jpg/330px-View_of_Chur.jpg"
+    },
+    {
+     "text": "Kristiansund",
+     "correct": true,
+     "logo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/89/Storkaia_i_Kristiansund.jpg/330px-Storkaia_i_Kristiansund.jpg"
+    },
+    {
+     "text": "Neapel",
+     "correct": false,
+     "logo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2d/N%C3%A1poles_y_Monte._Vesubio_2.jpg/330px-N%C3%A1poles_y_Monte._Vesubio_2.jpg"
+    },
+    {
+     "text": "Dole",
+     "correct": true,
+     "logo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/04/Dole_quartier_des_tanneurs.jpg/330px-Dole_quartier_des_tanneurs.jpg"
+    },
+    {
+     "text": "Iași",
+     "correct": false,
+     "logo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/41/Palatul_Culturii_Ia%C8%99i_-_seara_din_lateral_%28cropped%29.jpg/330px-Palatul_Culturii_Ia%C8%99i_-_seara_din_lateral_%28cropped%29.jpg"
+    },
+    {
+     "text": "Lissabon",
+     "correct": true,
+     "logo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/41/Lisbon_%2836831596786%29_%28cropped%29.jpg/330px-Lisbon_%2836831596786%29_%28cropped%29.jpg"
+    }
+   ],
+   "deco": [
+    "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/89/Storkaia_i_Kristiansund.jpg/330px-Storkaia_i_Kristiansund.jpg",
+    "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/41/Lisbon_%2836831596786%29_%28cropped%29.jpg/330px-Lisbon_%2836831596786%29_%28cropped%29.jpg",
+    "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/04/Dole_quartier_des_tanneurs.jpg/330px-Dole_quartier_des_tanneurs.jpg",
+    "✈️",
+    "🧳",
+    "🗺️",
+    "🇳🇴",
+    "🇫🇷",
+    "🇵🇹"
+   ]
+  },
+  {
+   "key": "zufall-dragola",
+   "cat": "random",
+   "type": "quiz",
+   "time": 20,
+   "points": 1,
+   "multi": false,
+   "media": null,
+   "who": "",
+   "text": "Welche Süssigkeit hat Rafael auf der Maturreise aus Versehen gestohlen?",
+   "options": [
+    {
+     "text": "Dragibus",
+     "correct": false,
+     "logo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/42/Dragibus.jpg/330px-Dragibus.jpg"
+    },
+    {
+     "text": "Goldbären",
+     "correct": false,
+     "logo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/66/Gummy_bears.jpg/330px-Gummy_bears.jpg"
+    },
+    {
+     "text": "Primavera Erdbeeren",
+     "correct": true,
+     "logo": "/media/haribo-primavera.webp"
+    },
+    {
+     "text": "Tropifrutti",
+     "correct": false,
+     "logo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/45/Haribo_Tropifrutti-7418.jpg/330px-Haribo_Tropifrutti-7418.jpg"
+    }
+   ],
+   "deco": [
+    "/media/haribo-primavera.webp",
+    "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/42/Dragibus.jpg/330px-Dragibus.jpg",
+    "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/66/Gummy_bears.jpg/330px-Gummy_bears.jpg",
+    "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/45/Haribo_Tropifrutti-7418.jpg/330px-Haribo_Tropifrutti-7418.jpg",
+    "🍬",
+    "🍭",
+    "🕵️",
+    "🛒",
+    "🚨"
+   ]
+  },
+  {
+   "key": "zufall-fuedu-song",
+   "cat": "random",
+   "type": "quiz",
+   "time": 30,
+   "points": 1,
+   "multi": false,
+   "who": "",
+   "media": {
+    "kind": "video",
+    "src": "/media/fuedu-song-ausschnitt.mp4",
+    "when": "before",
+    "phone": false,
+    "aspect": 1.7777777777777777
+   },
+   "text": "Füdu-Meierhans-Song: Welche Zeile kommt jetzt?",
+   "options": [
+    {
+     "text": "Immerhin hesch mit dr Lena es Ching",
+     "correct": false
+    },
+    {
+     "text": "Immerhin steisch ja nid uf Ching",
+     "correct": true
+    },
+    {
+     "text": "Immerhin wott d Lena vo dir es Ching",
+     "correct": false
+    },
+    {
+     "text": "Immerhin bisch sälber no es Ching",
+     "correct": false
+    }
+   ],
+   "deco": [
+    "🎹",
+    "🎤",
+    "🎶",
+    "🎵",
+    "🎼",
+    "🍑"
+   ]
+  },
+  {
+   "key": "zufall-brawl-kills",
+   "cat": "random",
+   "type": "slider",
+   "time": 25,
+   "points": 1,
+   "who": "",
+   "text": "Brawl Stars: Wie viele Kills hatte Adrian Martinez (Starspieler) in diesem Sieg?",
+   "min": 0,
+   "max": 15,
+   "step": 1,
+   "correct": 6,
+   "tolerance": 0,
+   "unit": "Kills",
+   "media": {
+    "kind": "image",
+    "src": "/media/brawl-sieg-verdeckt.jpg",
+    "when": "during",
+    "phone": true,
+    "aspect": 2.17687074829932
+   },
+   "unveil": "/media/brawl-sieg-echt.jpg",
+   "deco": [
+    "https://cdn.brawlify.com/brawlers/borderless/16000065.png",
+    "https://cdn.brawlify.com/brawlers/borderless/16000002.png",
+    "💀",
+    "🏆",
+    "🎮"
+   ]
+  },
+  {
+   "key": "zufall-strasse",
+   "cat": "random",
+   "type": "quiz",
+   "time": 20,
+   "points": 1,
+   "multi": false,
+   "who": "",
+   "text": "Gleich kommen Autos. Was macht der Mann?",
+   "media": {
+    "kind": "video",
+    "src": "/media/strasse-sprint.mp4",
+    "when": "before",
+    "phone": false,
+    "start": 0,
+    "end": 1.6,
+    "aspect": 0.5576923076923077
+   },
+   "unveil": "/media/strasse-sprint.mp4",
+   "options": [
+    {
+     "text": "Bleibt stehen, bis alles frei ist",
+     "correct": false
+    },
+    {
+     "text": "Wartet kurz, dann sprintet er rüber",
+     "correct": true
+    },
+    {
+     "text": "Läuft einfach weiter, ohne zu schauen",
+     "correct": false
+    },
+    {
+     "text": "Dreht um und geht zurück",
+     "correct": false
+    }
+   ],
+   "deco": [
+    "🚗",
+    "🚙",
+    "🏃",
+    "🚦",
+    "💨"
+   ]
+  },
+  {
+   "key": "zufall-shell-kill",
+   "cat": "random",
+   "type": "quiz",
+   "time": 20,
+   "points": 1,
+   "multi": false,
+   "who": "",
+   "text": "Shell Shockers: Er hat gerade Vegi gekillt. Wer killt ihn gleich?",
+   "media": {
+    "kind": "video",
+    "src": "/media/shell-vorher.mp4",
+    "when": "before",
+    "phone": false,
+    "aspect": 1.7777777777777777
+   },
+   "unveil": "/media/shell-kill.mp4",
+   "options": [
+    {
+     "text": "Thibault",
+     "correct": false,
+     "logo": "/media/mwuwrwj0-c9c8e5-person-thibault.jpg"
+    },
+    {
+     "text": "Adrian",
+     "correct": true,
+     "logo": "/media/mwuwrwgh-f028cb-person-adrian.jpg"
+    },
+    {
+     "text": "Elio",
+     "correct": false,
+     "logo": "/media/mwuwrwkx-4d10e5-person-elio.jpg"
+    },
+    {
+     "text": "David",
+     "correct": false,
+     "logo": "/media/mwuwrwjw-d8c169-person-david.jpg"
+    }
+   ],
+   "deco": [
+    "🥚",
+    "🍳",
+    "🔫",
+    "💥",
+    "🐣"
+   ]
+  },
+  {
+   "key": "zufall-superidol",
+   "cat": "random",
+   "type": "quiz",
+   "time": 20,
+   "points": 1,
+   "multi": false,
+   "who": "",
+   "text": "Alle kennen ihn als «Super Idol». Wie heisst der Song wirklich?",
+   "media": {
+    "kind": "video",
+    "src": "/media/superidol-foto.mp4",
+    "when": "before",
+    "phone": false,
+    "aspect": 0.5625
+   },
+   "unveil": "/media/superidol-echt.mp4",
+   "options": [
+    {
+     "text": "Super Idol的笑容 (Super Idols Lächeln)",
+     "correct": false
+    },
+    {
+     "text": "热爱105°C的你 (Dich, die ich mit 105 °C liebe)",
+     "correct": true
+    },
+    {
+     "text": "八月正午的阳光 (Augustsonne am Mittag)",
+     "correct": false
+    },
+    {
+     "text": "清纯的蒸馏水 (Reines destilliertes Wasser)",
+     "correct": false
+    }
+   ],
+   "deco": [
+    "🇨🇳",
+    "🎤",
+    "📱",
+    "🎶",
+    "🔥"
+   ]
+  },
+  {
+   "key": "zufall-flurin-gruss",
+   "cat": "random",
+   "type": "quiz",
+   "time": 20,
+   "points": 1,
+   "multi": false,
+   "who": "",
+   "text": "Was macht Flurin hier mit seinem Arm?",
+   "media": {
+    "kind": "image",
+    "src": "/media/flurin-gruss-verdeckt.jpg",
+    "when": "during",
+    "phone": true,
+    "aspect": 1.3333333333333333
+   },
+   "unveil": "/media/flurin-gruss-echt.jpg",
+   "options": [
+    {
+     "text": "Macht das Peace-Zeichen ✌️",
+     "correct": false
+    },
+    {
+     "text": "Grüsst mit dem Arm nach oben 👋",
+     "correct": true
+    },
+    {
+     "text": "Zeigt den Daumen hoch 👍",
+     "correct": false
+    },
+    {
+     "text": "Kratzt sich am Kopf 🤔",
+     "correct": false
+    }
+   ],
+   "deco": [
+    "🖐️",
+    "🛋️",
+    "🖼️",
+    "📸"
+   ]
+  },
+  {
+   "key": "zufall-flurin-traegt",
+   "cat": "random",
+   "type": "quiz",
+   "time": 20,
+   "points": 1,
+   "multi": false,
+   "who": "",
+   "text": "Wen trägt Flurin hier kopfüber durchs Schulzimmer?",
+   "media": {
+    "kind": "image",
+    "src": "/media/flurin-traegt-verdeckt.jpg",
+    "when": "during",
+    "phone": true,
+    "aspect": 0.75
+   },
+   "unveil": "/media/flurin-traegt-echt.jpg",
+   "options": [
+    {
+     "text": "Samuel",
+     "correct": false,
+     "logo": "/media/mwuwrwi0-04ecb0-person-samuel.jpg"
+    },
+    {
+     "text": "Elio",
+     "correct": false,
+     "logo": "/media/mwuwrwkx-4d10e5-person-elio.jpg"
+    },
+    {
+     "text": "Bhavesh",
+     "correct": true,
+     "logo": "/media/mwuwrwh2-2c1c8a-person-bhavesh.jpg"
+    },
+    {
+     "text": "Joachim",
+     "correct": false,
+     "logo": "/media/mwuwrwms-1c1205-person-joachim.jpg"
+    }
+   ],
+   "deco": [
+    "🤸",
+    "💪",
+    "🙃",
+    "😂"
+   ]
+  },
+  {
+   "key": "zufall-wandtafel",
+   "cat": "random",
+   "type": "quiz",
+   "time": 20,
+   "points": 1,
+   "multi": false,
+   "who": "",
+   "text": "Was steht an der Wandtafel, auf die der Lehrer zeigt?",
+   "media": {
+    "kind": "image",
+    "src": "/media/wandtafel-verdeckt.jpg",
+    "when": "during",
+    "phone": true,
+    "aspect": 1.3333333333333333
+   },
+   "unveil": "/media/wandtafel-echt.jpg",
+   "options": [
+    {
+     "text": "Bolligen Aufstieg",
+     "correct": false
+    },
+    {
+     "text": "FCG Cupsieger",
+     "correct": true
+    },
+    {
+     "text": "Flurin is gay",
+     "correct": false
+    },
+    {
+     "text": "IA IA AH JA JA JA",
+     "correct": false
+    }
+   ],
+   "deco": [
+    "🏆",
+    "⚽",
+    "🧑‍🏫",
+    "✏️"
+   ]
+  },
+  {
+   "key": "zufall-plakat",
+   "cat": "random",
+   "type": "quiz",
+   "time": 25,
+   "points": 1,
+   "multi": false,
+   "who": "",
+   "text": "Welches Plakat schaut der Mann an?",
+   "media": {
+    "kind": "image",
+    "src": "/media/plakat-verdeckt.jpg",
+    "when": "before",
+    "phone": false,
+    "aspect": 0.75
+   },
+   "unveil": "/media/plakat-echt.jpg",
+   "options": [
+    {
+     "text": "Plakat A",
+     "correct": false,
+     "logo": "/media/plakat-hassig-b.jpg"
+    },
+    {
+     "text": "Plakat B",
+     "correct": false,
+     "logo": "/media/plakat-hassig-d.jpg"
+    },
+    {
+     "text": "Plakat C",
+     "correct": true,
+     "logo": "/media/plakat-hassig-a.jpg"
+    },
+    {
+     "text": "Plakat D",
+     "correct": false,
+     "logo": "/media/plakat-hassig-c.jpg"
+    }
+   ],
+   "deco": [
+    "🎭",
+    "🎬",
+    "🖼️",
+    "👓"
+   ],
+   "bigPics": true
+  },
+  {
+   "key": "zufall-samuel-handy",
+   "cat": "random",
+   "type": "quiz",
+   "time": 20,
+   "points": 1,
+   "multi": false,
+   "who": "",
+   "text": "Die Lektion hat schon begonnen. Welches Spiel spielt Samuel noch?",
+   "media": {
+    "kind": "video",
+    "src": "/media/samuel-zoom.mp4",
+    "when": "before",
+    "phone": false,
+    "aspect": 1.7777777777777777
+   },
+   "unveil": "/media/samuel-handy-zoom.jpg",
+   "options": [
+    {
+     "text": "Subway Surfers",
+     "correct": false,
+     "logo": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/0e/f4/67/0ef4676a-cb15-b8ec-d758-f2ccd62fe751/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/512x512bb.jpg"
+    },
+    {
+     "text": "Clash Royale",
+     "correct": true,
+     "logo": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/82/9e/a7/829ea73c-c333-1953-f5fb-c16ea2ed80e3/AppIcon-0-0-1x_U007emarketing-0-7-0-85-220.png/512x512bb.jpg"
+    },
+    {
+     "text": "Brawl Stars",
+     "correct": false,
+     "logo": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/a9/d5/b9/a9d5b9d4-4f5f-a5c1-b501-8e33022ceae5/AppIcon-0-0-1x_U007epad-0-1-85-220.png/512x512bb.jpg"
+    },
+    {
+     "text": "Block Blast!",
+     "correct": false,
+     "logo": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/06/6a/19/066a19c3-533a-aad3-bce3-1fdadda04df4/AppIcon-0-0-1x_U007emarketing-0-11-0-sRGB-85-220.png/512x512bb.jpg"
+    }
+   ],
+   "deco": [
+    "📱",
+    "👑",
+    "🧑‍🏫",
+    "🤫"
+   ]
+  },
+  {
+   "key": "zufall-bhavesh-dribbling",
+   "cat": "random",
+   "type": "quiz",
+   "time": 20,
+   "points": 1,
+   "multi": false,
+   "who": "",
+   "text": "Bhavesh hat den Ball am Flügel. Was macht er jetzt?",
+   "media": {
+    "kind": "video",
+    "src": "/media/bhavesh-dribbling.mp4",
+    "when": "before",
+    "phone": false,
+    "start": 0,
+    "end": 2,
+    "aspect": 0.5625
+   },
+   "unveil": "/media/bhavesh-dribbling.mp4",
+   "options": [
+    {
+     "text": "Zieht nach innen, schiesst aus 16 Metern und der Goalie hält",
+     "correct": false
+    },
+    {
+     "text": "Dribbelt an der 66 vorbei, flankt flach rein und holt eine Ecke raus",
+     "correct": true
+    },
+    {
+     "text": "Spielt zurück, bekommt den Ball wieder und schiesst knapp drüber",
+     "correct": false
+    },
+    {
+     "text": "Verliert den Ball an die 66, foult ihn und sieht Gelb",
+     "correct": false
+    }
+   ],
+   "deco": [
+    "⚽",
+    "🏃",
+    "🚩",
+    "🥅"
+   ]
+  }
+ ],
+ "people": {
+  "Adrian": "/media/mwuwrwgh-f028cb-person-adrian.jpg",
+  "Bhavesh": "/media/mwuwrwh2-2c1c8a-person-bhavesh.jpg",
+  "Samuel": "/media/mwuwrwi0-04ecb0-person-samuel.jpg",
+  "Thibault": "/media/mwuwrwj0-c9c8e5-person-thibault.jpg",
+  "David": "/media/mwuwrwjw-d8c169-person-david.jpg",
+  "Elio": "/media/mwuwrwkx-4d10e5-person-elio.jpg",
+  "Andrin": "/media/mwuwrwlu-ee0810-person-andrin.jpg",
+  "Joachim": "/media/mwuwrwms-1c1205-person-joachim.jpg",
+  "Rafael": "/media/mwuwrwnq-f305fd-person-rafael.jpg",
+  "Flurin": "/media/mwuwrwok-1357f3-person-flurin.jpg",
+  "Lenny": "/media/mwuwrwpi-0de093-person-lenny.jpg",
+  "Otto": "/media/mwuwrwqd-8753a9-person-otto.jpg"
+ }
+}

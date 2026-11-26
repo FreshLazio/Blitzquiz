@@ -1,0 +1,40 @@
+Blitzquiz online stellen (Render)
+=================================
+
+1. «Online-Paket bauen.bat» starten. Es entsteht der Ordner online\ mit
+   Server, Seiten, allen Quizzen und nur den Bildern/Videos, die darin
+   vorkommen (zurzeit 57 Dateien, ca. 25 MB). Steht «FEHLT in media/»,
+   zuerst die Datei nachliefern.
+
+2. GitHub (github.com > New repository):
+   Name «blitzquiz», unbedingt PRIVATE (Fotos, Crush-Namen), sonst nichts
+   ankreuzen > Create repository.
+   Dann «uploading an existing file» anklicken und den INHALT von online\
+   ins Fenster ziehen (alle Dateien und die Ordner media, public, quizzes,
+   nicht den Ordner online selbst). Unten «Commit changes».
+   Kontrolle: im Repo müssen oben server.mjs, package.json, render.yaml
+   und die drei Ordner stehen.
+
+3. Render (dashboard.render.com):
+   New > Blueprint > GitHub verbinden, privates Repo «blitzquiz» erlauben
+   und auswählen. Render liest render.yaml (Frankfurt, Free, npm install,
+   node server.mjs) und fragt nur nach BQ_KEY:
+   einen langen geheimen Schlüssel eintragen, nur du kennst ihn.
+   > Apply. Der erste Build dauert 2-4 Minuten.
+
+   (Ohne Blueprint geht auch: New > Web Service > Repo, Region Frankfurt,
+   Plan Free, Build «npm install», Start «node server.mjs»,
+   Environment BQ_KEY = dein Schlüssel.)
+
+4. Fertig: https://blitzquiz.onrender.com (oder der Name, den Render zeigt)
+   Host: /host?quiz=kollegen öffnen, Schlüssel einmal eingeben.
+   Mitspieler öffnen nur die Adresse und geben die PIN ein, kein WLAN nötig.
+   Ton kommt nur vom Host-Computer.
+
+Wichtig
+- Free-Plan schläft nach 15 Min. Erster Aufruf dauert ca. 30-50 s.
+  Vor dem Spiel die Seite einmal öffnen.
+- Änderungen im Editor online gehen beim nächsten Neustart verloren.
+  Quizze darum lokal bearbeiten, Paket neu bauen, geänderte Dateien auf
+  GitHub hochladen (gleiche Namen überschreiben). Render baut nach 1-3 Min neu.
+- Laufende Spiele gehen bei einem Neustart/Update verloren.
