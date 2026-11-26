@@ -1,0 +1,15 @@
+services:
+  - type: web
+    name: blitzquiz
+    runtime: node
+    region: frankfurt
+    plan: free
+    rootDir: online
+    buildCommand: npm install
+    startCommand: node server.mjs
+    healthCheckPath: /
+    envVars:
+      - key: BQ_KEY
+        sync: false
+      - key: NODE_VERSION
+        value: "20"
