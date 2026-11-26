@@ -1,0 +1,147 @@
+{
+ "title": "Demo: Alle Antwort-Arten",
+ "cover": "/media/demo-planeten.svg",
+ "questions": [
+  {
+   "type": "quiz",
+   "text": "Welche Farbe entsteht, wenn man Blau und Gelb mischt?",
+   "time": 20,
+   "points": 1,
+   "media": null,
+   "options": [
+    {
+     "text": "",
+     "correct": true
+    },
+    {
+     "text": "",
+     "correct": false
+    },
+    {
+     "text": "",
+     "correct": false
+    },
+    {
+     "text": "",
+     "correct": false
+    }
+   ],
+   "multi": false
+  },
+  {
+   "type": "tf",
+   "text": "Der Mount Everest ist höher als 8000 Meter.",
+   "time": 10,
+   "points": 1,
+   "media": null,
+   "answer": true
+  },
+  {
+   "type": "quiz",
+   "text": "Welche davon sind Planeten? (alle wählen)",
+   "time": 30,
+   "points": 2,
+   "media": {
+    "kind": "image",
+    "src": "/media/mwuujmqf-78ab26-reissen_bild_david_Seite_6.jpg",
+    "when": "during",
+    "phone": false,
+    "aspect": 0.653322969296541
+   },
+   "multi": true,
+   "options": [
+    {
+     "text": "Mars",
+     "correct": true
+    },
+    {
+     "text": "Mond",
+     "correct": false
+    },
+    {
+     "text": "Venus",
+     "correct": true
+    },
+    {
+     "text": "Sonne",
+     "correct": false
+    }
+   ]
+  },
+  {
+   "type": "type",
+   "text": "Wie heisst die Bundesstadt der Schweiz?",
+   "time": 30,
+   "points": 1,
+   "media": null,
+   "accept": [
+    "Bern"
+   ]
+  },
+  {
+   "type": "slider",
+   "text": "Wie viele Kantone hat die Schweiz?",
+   "time": 20,
+   "points": 1,
+   "media": null,
+   "min": 0,
+   "max": 50,
+   "step": 1,
+   "correct": 26,
+   "tolerance": 0,
+   "unit": ""
+  },
+  {
+   "type": "order",
+   "text": "Ordne von leicht nach schwer.",
+   "time": 30,
+   "points": 1,
+   "media": null,
+   "items": [
+    "Maus",
+    "Katze",
+    "Pferd",
+    "Elefant"
+   ]
+  },
+  {
+   "type": "pin",
+   "text": "Tippe auf den Saturn!",
+   "time": 30,
+   "points": 1,
+   "media": {
+    "kind": "image",
+    "src": "/media/demo-planeten.svg",
+    "when": "during",
+    "phone": false,
+    "aspect": 2
+   },
+   "target": {
+    "x": 0.73,
+    "y": 0.5,
+    "r": 0.06
+   }
+  },
+  {
+   "type": "poll",
+   "text": "Wie hat dir das Quiz gefallen?",
+   "time": 20,
+   "points": 0,
+   "media": null,
+   "options": [
+    {
+     "text": "Mega!"
+    },
+    {
+     "text": "Gut"
+    },
+    {
+     "text": "Geht so"
+    },
+    {
+     "text": "Nochmal!"
+    }
+   ]
+  }
+ ]
+}

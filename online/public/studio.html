@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Blitzquiz Studio</title>
+<link rel="stylesheet" href="/style.css">
+<style>
+  header { display: flex; align-items: center; gap: 16px; padding: 18px 28px; }
+  header .sp { flex: 1; }
+  main { padding: 0 28px 40px; }
+  .grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(260px, 1fr)); gap: 18px; }
+  .qz { padding: 0; overflow: hidden; display: flex; flex-direction: column; }
+  .qz .cov { height: 130px; background: linear-gradient(135deg, var(--c3), var(--c4)); background-size: cover; background-position: center; display: grid; place-items: center; font-size: 46px; }
+  .qz .bd { padding: 14px; display: grid; gap: 8px; }
+  .qz h3 { margin: 0; font-size: 19px; }
+  .qz .row { display: flex; gap: 6px; flex-wrap: wrap; }
+  .new { border: 3px dashed #ffffff44; border-radius: var(--r); display: grid; place-items: center; min-height: 240px; color: #fff; background: transparent; font-size: 20px; font-weight: 800; }
+  .new:hover { background: #ffffff0d; }
+</style>
+</head>
+<body>
+<header><a href="/" style="text-decoration:none;color:inherit" id="lg"></a><span class="sp"></span>
+  <label class="btn ghost small">JSON importieren<input type="file" id="imp" accept=".json" hidden></label>
+</header>
+<main><h2>Meine Quizze</h2><div class="grid" id="list"></div></main>
+<script type="module">
+import { LOGO, esc, $ } from '/common.js';
+$('#lg').innerHTML = LOGO;
+const id = () => 'q' + Date.now().toString(36);
+async function load() {
+  const L = await (await fetch('/api/quizzes')).json();
+  $('#list').innerHTML = `<button class="new" id="nw">＋ Neues Quiz</button>` + L.map(q => `
+    <div class="card qz"><div class="cov" style="${q.cover ? `background-image:url('${esc(q.cover)}')` : ''}">${q.cover ? '' : '⚡'}</div>
+    <div class="bd"><h3>${esc(q.title)}</h3><span class="muted">${q.count} Fragen</span>
+    <div class="row"><a class="btn small" href="/host?quiz=${q.id}">▶ Hosten</a><a class="btn small dark" href="/edit?id=${q.id}">Bearbeiten</a>
+    <button class="btn small ghost" style="color:var(--ink);background:#eef" data-dup="${q.id}">Kopie</button>
+    <button class="btn small ghost" style="color:var(--bad);background:#fee" data-del="${q.id}" data-t="${esc(q.title)}">Löschen</button></div></div></div>`).join('');
+  $('#nw').onclick = async () => {
+    const nid = id();
+    await fetch('/api/quizzes/' + nid, { method: 'PUT', body: JSON.stringify({ title: 'Neues Quiz', questions: [] }) });
+    location.href = '/edit?id=' + nid;
+  };
+  document.querySelectorAll('[data-del]').forEach(b => b.onclick = async () => {
+    if (!confirm(`«${b.dataset.t}» wirklich löschen?`)) return;
+    await fetch('/api/quizzes/' + b.dataset.del, { method: 'DELETE' }); load();
+  });
+  document.querySelectorAll('[data-dup]').forEach(b => b.onclick = async () => {
+    const q = await (await fetch('/api/quizzes/' + b.dataset.dup)).json(); q.title += ' (Kopie)';
+    await fetch('/api/quizzes/' + id(), { method: 'PUT', body: JSON.stringify(q) }); load();
+  });
+}
+$('#imp').onchange = async e => {
+  const f = e.target.files[0]; if (!f) return;
+  try { const q = JSON.parse(await f.text()); if (!Array.isArray(q.questions)) throw 0;
+    await fetch('/api/quizzes/' + id(), { method: 'PUT', body: JSON.stringify(q) }); load();
+  } catch { alert('Keine gültige Quiz-Datei.'); }
+};
+load();
+</script>
+</body>
+</html>
