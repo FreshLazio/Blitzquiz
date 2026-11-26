@@ -256,10 +256,11 @@ function publicQuestion(g, forPlayer) {
   const q = cur(g);
   if (!q) return null;
   const o = { type: q.type, text: q.text, time: q.time, cat: g.quiz.series ? (q.cat || 'random') : null, who: q.who || '', photo: g.quiz.people?.[q.who] || '', points: q.points ?? 1, multi: !!q.multi, num: g.qi + 1, total: g.quiz.questions.length, deco: Array.isArray(q.deco) ? q.deco.slice(0, 9) : [] };
-  if (q.type === 'quiz' || q.type === 'poll') { o.options = q.options.map(x => x.text); if (q.options.some(x => x.logo)) o.logos = q.options.map(x => x.logo || ''); if (q.bigPics) o.bigPics = true; }
+  if (q.type === 'quiz' || q.type === 'poll') { o.options = q.options.map(x => x.text); if (q.options.some(x => x.logo)) o.logos = q.options.map(x => x.logo || ''); }
+  if (q.bigPics) o.bigPics = true;
   if (q.type === 'tf') o.options = ['Wahr', 'Falsch'];
   if (q.type === 'slider') Object.assign(o, { min: q.min, max: q.max, step: q.step || 1, unit: q.unit || '' });
-  if (q.type === 'order') o.items = g.orderShuffle.map(([t, i]) => ({ t, i }));
+  if (q.type === 'order') o.items = g.orderShuffle.map(([t, i]) => ({ t, i, pic: q.itemPics?.[i] || '' }));
   if (q.type === 'pin' || (forPlayer && q.media?.phone && q.media.kind === 'image')) o.image = q.media?.src || '';
   if (q.type === 'pin') o.aspect = q.media?.aspect || 1;
   if (!forPlayer) o.media = q.media || null;
@@ -330,7 +331,7 @@ function stats(g) {
     s.correctValue = q.correct; s.min = q.min; s.max = q.max; s.unit = q.unit || ''; s.tolerance = q.tolerance || 0;
     s.avg = s.values.length ? s.values.reduce((a, b) => a + b, 0) / s.values.length : null;
   } else if (q.type === 'order') {
-    s.items = q.items;
+    s.items = q.items; s.itemPics = q.itemPics || [];
   } else if (q.type === 'pin') {
     s.points = ans.map(x => ({ x: x.a?.x, y: x.a?.y, ok: x.correct }));
     s.target = q.target; s.image = q.media?.src; s.aspect = q.media?.aspect || 1;
