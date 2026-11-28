@@ -7,11 +7,12 @@ if (!quizId) location.href = '/studio';
 let st = null, key = '', stopRing = null, ytPlayer = null, sess = JSON.parse(sessionStorage['bqHost_' + quizId] || 'null');
 
 const net = connect(onMsg, api => {
-  api.send(sess ? { t: 'host', pin: sess.pin, key: sess.key, quiz: quizId } : { t: 'host', quiz: quizId, admin: adminKey() });
+  // Schlüssel immer mitschicken: ist das alte Spiel weg (Server-Neustart), entsteht sonst eine Schleife
+  api.send({ t: 'host', quiz: quizId, admin: adminKey(), ...(sess ? { pin: sess.pin, key: sess.key } : {}) });
 });
 
 function onMsg(m) {
-  if (m.t === 'error' && m.auth && askKey()) return location.reload();
+  if (m.t === 'error' && m.auth) { sessionStorage.removeItem('bqHost_' + quizId); if (askKey()) return location.reload(); }
   if (m.t === 'error') { app.innerHTML = `<div class="titlecard"><div class="card"><h2>${esc(m.msg)}</h2><a class="btn" href="/studio">Zum Studio</a></div></div>`; return; }
   if (m.t === 'hosted') { sess = { pin: m.pin, key: m.key }; sessionStorage['bqHost_' + quizId] = JSON.stringify(sess); return; }
   if (m.t === 'react') return flyReact(m.e, m.name);
